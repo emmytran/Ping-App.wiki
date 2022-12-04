@@ -1,4 +1,5 @@
 Welcome to the FS-CSCI150-F22-Team4 wiki!
+
 In case the library are not properly install when merge. These are some of the command to run in the terminal to add the correct library to run the code correctly. 
 
 The library code for Contact, SMS, and Permission command: 
